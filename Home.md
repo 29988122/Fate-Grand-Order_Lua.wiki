@@ -1,0 +1,1 @@
+![](https://vignette1.wikia.nocookie.net/fategrandorder/images/2/2d/Chaldea_Security_Organization_Logo.png/revision/latest/scale-to-width-down/2000?cb=20161119083347)Welcome to the Fate-Grand-Order_Lua wiki!
