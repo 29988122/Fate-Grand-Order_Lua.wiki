@@ -1,6 +1,6 @@
 # readme
 * [readme.md](https://github.com/29988122/Fate-Grand-Order_Lua/blob/master/README.md)
-* [讀我檔案](https://github.com/29988122/Fate-Grand-Order_Lua/wiki/readme.md-%E6%97%A5%E6%9C%AC%E8%AA%9E)
+* [讀我檔案](https://github.com/29988122/Fate-Grand-Order_Lua/wiki/readme.md-%E6%AD%A3%E9%AB%94%E4%B8%AD%E6%96%87)
 * [マニュアル](https://github.com/29988122/Fate-Grand-Order_Lua/wiki/readme.md-%E6%97%A5%E6%9C%AC%E8%AA%9E)
 # Documentation
 * [Module Behavior](https://github.com/29988122/Fate-Grand-Order_Lua/wiki/Module-Behavior-Documentation)
