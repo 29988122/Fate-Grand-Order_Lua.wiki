@@ -1,3 +1,3 @@
 [readme.md 正體中文](https://github.com/29988122/Fate-Grand-Order_Lua/wiki/readme.md-%E6%97%A5%E6%9C%AC%E8%AA%9E)
 
-# [https://www.google.com/](https://www.google.com/)
+* [https://www.google.com/](https://www.google.com/)
