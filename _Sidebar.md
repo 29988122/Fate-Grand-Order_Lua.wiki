@@ -9,6 +9,9 @@
 ***
 
 # Developer Documentation
+* [Lua 5.1 documentation](https://www.lua.org/manual/5.1/)
+* [Sikuli script, implemented partially by AnkuLua](http://doc.sikuli.org/sikuli-script-index.html)
+* [AnkuLua framework API documentation](http://ankulua.boards.net/thread/181/api-quick-reference)
+
 ## Module Behavior
 * [AutoSupportSelection](https://github.com/29988122/Fate-Grand-Order_Lua/wiki/AutoSupportSelection)
-* [https://www.google.com/](https://www.google.com/)
