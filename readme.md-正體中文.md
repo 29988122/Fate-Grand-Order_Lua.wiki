@@ -1,5 +1,5 @@
 # Fate-Grand-Order_Lua
-**詳細說明還是請參照英文版的readme.md；雖然我會講三國語言+一個方言，但是我真的沒辦法同時維護三份文件。**
+**詳細說明還是請參照[英文版的readme.md](https://github.com/29988122/Fate-Grand-Order_Lua/blob/master/README.md)；雖然我會講三國語言+一個方言，但是我真的沒辦法同時維護三份文件。**
 
 本腳本支援中國美國臺灣和日本伺服器，Android版本必須<Oreo 8.0，否則請使用模擬器。
 
@@ -28,15 +28,15 @@
 ***
 
 # 目次:
-* [安裝](#install)
+* [安裝](#安裝)
   * [Android 8.1 以上](#android-81以上)
-* [用法](#usage)
-* [額外腳本](#extra-scripts)
-* [活動](#events)
-* [障礙排除](#troubleshooting)
+* [用法](#用法)
+* [額外腳本](#額外腳本)
+* [活動](#活動)
+* [進階功能](#進階功能)
+* [障礙排除](#障礙排除)
   * [Syntax error: unexpected symbol near '燎](#syntax-error-unexpected-symbol-near-燎)
-* [希望腳本可以追加___功能！](#feature-requests)
-有功能需要加入，腳本有問題，請去上面的issue討論版發新的討論文章，我會盡力做到。
+* [希望腳本可以追加___功能！](#希望腳本可以追加___功能！)
 
 ***
 
@@ -54,3 +54,61 @@
 Android版本更新就是雷啊，安全越來越強越來越搞人，你想裝daemon還是幹嘛都不行，沒root寸步難行。雖然你還是可以用```Media Projection```跟```Android Accessibility Android協助工具```，就可以**不安裝daemon還能夠執行Ankulua**，在AnkuLua裡面調設定就可以了。
 
 不過，我不太推薦。有問題的時候你必須到[這邊](http://ankulua-tw.boards.net/board/1/)去問。很不幸 QQ，因為這兩個方法還不太成熟，我們沒辦法幫忙你解決問題，要問AnkuLua的作者。
+
+## 用法:
+請根據你的所在伺服器選擇lua檔案:
+* FGO 伺服器(中國/日本/臺灣/美國)
+    * FGO_CN_REGULAR.lua
+    * FGO_JP_REGULAR.lua
+    * FGO_TW_REGULAR.lua
+    * FGO_EN_REGULAR.lua
+
+讓遊戲畫面進入:
+* 選單畫面，想要農的關卡放在第一個（螢幕右上角）
+* 戰鬥畫面
+
+就可以開始執行腳本了。
+
+本腳本會自動進入該戰鬥，幫你選卡，一直重複到體力耗盡。
+
+## 額外腳本:
+```_auto_friendgacha.lua```
+
+如題，刷友抽轉蛋用的，會一直轉到包包滿為止。你也可以拿他來轉一般轉蛋啦，不過不是很建議...
+
+```_auto_gift_exchange.lua```
+
+尼祿祭或是聖誕換獎勵用的。DW的UX實在做的太爛了，只好我們自己來。
+檔案裡面的```setImagePath(dir .. "image_JP")```要根據你的所在伺服器改成 ```image_JP``` ```image_EN``` ```image_TW``` ```image_CN```。
+
+## 活動:
+如果活動長得比較特別，有奇怪的系統:
+* 戰鬥前要用道具上buff
+* 戰鬥後有額外獎勵視窗要點
+
+請把```isEvent```改成1。
+
+這樣某些活動就可以正常跑了。
+
+不過像是伊修塔爾賽車啦或是鬼島之類的活動需要一些特殊的腳本自訂才能跑。
+真有需求，請洽issue討論版。
+
+## 進階功能:
+
+請看英文版，揪咪。
+https://github.com/29988122/Fate-Grand-Order_Lua/blob/master/README.md#advanced-features
+
+## 障礙排除
+此處列出常見問題。
+
+### Syntax error: unexpected symbol near '燎:
+如果你用UTF-8 BOM格式來存設定檔FGO_XX_REGULAR.lua，就會壞掉。
+
+請下載 [Notepad++](https://notepad-plus-plus.org/) 或是類似的文字編輯軟體，用UTF-8 **不含BOM** 來存檔就可以了。
+
+![notepad-utf8](https://user-images.githubusercontent.com/4316326/48924293-944ab400-ee9d-11e8-869e-37a0a3456ff9.png)
+
+## 希望腳本可以追加___功能！:
+有功能需要加入，腳本有問題，請去上面的issue討論版發新的討論文章，我會盡力做到。
+
+Enjoy the game!
