@@ -1,5 +1,5 @@
 # Fate-Grand-Order_Lua
-詳しい説明は[英語バージョン](https://github.com/29988122/Fate-Grand-Order_Lua/blob/master/README.md)を参照してください。私はtrilingualですが、3つのヘルプファイルを同時に更新するのは手に余る。
+**詳しい説明は[英語バージョン](https://github.com/29988122/Fate-Grand-Order_Lua/blob/master/README.md)を参照してください。私はtrilingualですが、3つのヘルプファイルを同時に更新するのは手に余る。**
 
 このスクリプトは米国、台湾、日本、中国のFGOサーバーをサポートしています。Androidバージョンには<8.0 oreoが必須、あるいはエミュレーターを使ってください。
 
