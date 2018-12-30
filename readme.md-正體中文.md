@@ -3,7 +3,7 @@
 
 本腳本支援中國美國臺灣和日本伺服器，Android版本必須<Oreo 8.0，否則請使用模擬器。
 
-[(如果我的手機>Android 8.1怎麼辦？)](#android-81-以上)
+[(如果我的手機>Android 8.1怎麼辦？)](#android-81以上)
 
 有問題請在issue討論區發問，不要太害羞 xD
 
@@ -29,7 +29,7 @@
 
 # 目次:
 * [安裝](#install)
-  * [Android 8.1 以上](#android-81-and-above)
+  * [Android 8.1 以上](#android-81以上)
 * [用法](#usage)
 * [額外腳本](#extra-scripts)
 * [活動](#events)
