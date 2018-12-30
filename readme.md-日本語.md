@@ -76,7 +76,22 @@ Androidの安全機能はバージョンアップ毎に厳しくなり、rootな
 そしたらスクリプトを起動してください。
 スクリプトは自動的に戦闘に入り、カードを選択し、繰り返し、体力を使い果たしてまで実行します。
 
+## 他のスクリプト:
+[英語バージョン](https://github.com/29988122/Fate-Grand-Order_Lua/blob/master/README.md)を参照してください。
 
+$# イベント:
+[英語バージョン](https://github.com/29988122/Fate-Grand-Order_Lua/blob/master/README.md)を参照してください。
+
+## 上級者機能:
+[英語バージョン](https://github.com/29988122/Fate-Grand-Order_Lua/blob/master/README.md)を参照してください。
+
+## トラブルシューティング:
+[英語バージョン](https://github.com/29988122/Fate-Grand-Order_Lua/blob/master/README.md)を参照してください。
+
+### syntax-error-unexpected-symbol-near-燎:
+[英語バージョン](https://github.com/29988122/Fate-Grand-Order_Lua/blob/master/README.md)を参照してください。
+
+## 機能要望:
 バグとか機能要望とかは大歓迎。issue掲示板で新たなスレを立ち上げてください。
 
-## 他のスクリプト:
+Enjoy the game!
