@@ -7,7 +7,7 @@
 * [How to take a screenshot and resize properly](https://github.com/29988122/Fate-Grand-Order_Lua/wiki/How-to-take-a-screenshot-and-resize-properly)
 
 ***
-
 # Developer's guide
-* [Module Behavior](https://github.com/29988122/Fate-Grand-Order_Lua/wiki/Module-Behavior-Documentation)
+## Module Behavior
+* [AutoSupportSelection](https://github.com/29988122/Fate-Grand-Order_Lua/wiki/AutoSupportSelection)
 * [https://www.google.com/](https://www.google.com/)
