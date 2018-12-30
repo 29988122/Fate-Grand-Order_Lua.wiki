@@ -1,4 +1,4 @@
-NO MORE BIND CODES
+**NO MORE BIND CODES**
 
 Root needed, install Magisk on your phone, uninstall it later if you wish. 
 
