@@ -1,10 +1,10 @@
-## Screenshot
+## Preparing Screenshots
+[The general guide to prepare a screenshot for recognition.](https://github.com/29988122/Fate-Grand-Order_Lua/wiki/How-to-take-a-screenshot-and-resize-properly)
 
-The general guide to make a s
-The pic must be a png file, cropped from 1280\*720 game screenshot. Name the file yourself and put the filename(s) in the options ```Support_PreferredServants``` or ```Support_PreferredCEs```, accordingly.
-
-Your screenshot can be anything, as long as it's inside the area outlined in red:
+The region cropped out can be anything, as long as it's inside the area outlined in red:
 ![support_list_region](https://raw.githubusercontent.com/29988122/Fate-Grand-Order_Lua/master/docs/support_list_region.png)
+
+Name the file(s) yourself, and put them in the options ```Support_PreferredServants``` or ```Support_PreferredCEs```, accordingly.
 
 ## Support_PreferredServants and Support_PreferredCEs
 
