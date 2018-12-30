@@ -36,7 +36,7 @@
 * [進階功能](#進階功能)
 * [障礙排除](#障礙排除)
   * [Syntax error: unexpected symbol near '燎](#syntax-error-unexpected-symbol-near-燎)
-* [希望腳本可以追加___功能！](#希望腳本可以追加___功能！)
+* [希望腳本可以追加___功能！](#希望腳本可以追加___功能)
 
 ***
 
