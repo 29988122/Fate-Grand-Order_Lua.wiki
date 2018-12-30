@@ -12,4 +12,5 @@ Here's a brief tutorial for you to follow:
 7. You should be OK now. Name your image and put it into image folders.
 
 On phones with aspect ratio **other than 16:9**, it will still work. Most of the time. Hopefully. 
+
 Taking screenshot with Nox emulator is always an option, though.
