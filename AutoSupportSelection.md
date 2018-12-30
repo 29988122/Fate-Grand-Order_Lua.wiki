@@ -4,7 +4,7 @@
 The region cropped out can be anything, as long as it's inside the area outlined in red:
 ![support_list_region](https://raw.githubusercontent.com/29988122/Fate-Grand-Order_Lua/master/docs/support_list_region.png)
 
-Name the file(s) yourself, and put them in the options ```Support_PreferredServants``` or ```Support_PreferredCEs```, accordingly.
+Put the filename(s) in the options ```Support_PreferredServants``` or ```Support_PreferredCEs```, accordingly.
 
 ## Support_PreferredServants and Support_PreferredCEs
 
