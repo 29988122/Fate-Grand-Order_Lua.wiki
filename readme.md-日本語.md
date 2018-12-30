@@ -40,6 +40,8 @@
 
 ***
 
+## インストール:
+
 1.**Androidで**AnkuLuaの最新バージョンをインストールしてください。https://play.google.com/store/apps/details?id=com.appautomatic.ankulua.trial
 
 2.当スクリプトの最新バージョン[release](https://github.com/29988122/Fate-Grand-Order_Lua/releases)をダウンロードし、**パソコンに**解凍してください。
@@ -52,9 +54,29 @@
 
 6.daemonのインストールが終わったら、usb debuggingをオフにして、USBケーブルを取り外してもいいです。**携帯が再起動したらDaemonを再インストールする必要はあります。**
 
-7.AnkuLuaを起動して、
+7.AnkuLuaを起動して、Daemonをチェックしてください。サーバーに対応するスクリプトをロードし、準備は終わり。ゲームを自分のやり方で楽しんでください！
 
-7.
+### Android 8.1 以上:
+Androidの安全機能はバージョンアップ毎に厳しくなり、rootなしのDaemonやtweakの適用はだんだん難しくなっています。AnkuLuaの設定をいじって、```Media Projection``` と ```Android Accessibility```を使ったら**daemonなしで**実行可能ですが、お勧めはできません。
+
+もし問題があったら、こちらではサポートの対応はできませんので、AnkuLuaの作者に[直接問い合わせてください。](http://ankulua.boards.net/board/1/general-discussion) 手に余るissueですので、残念です。
+
+## 使い方:
+サーバーに基づいてluaファイルを選択してください:
+* FGO サーバー（中国、日本、台湾、米国）
+    * FGO_CN_REGULAR.lua
+    * FGO_JP_REGULAR.lua
+    * FGO_TW_REGULAR.lua
+    * FGO_EN_REGULAR.lua
+
+ゲームをこれらの画面に:
+* クエスト選択、周回したいクエストを一番右上にしてください。
+* 戦闘画面
+
+そしたらスクリプトを起動してください。
+スクリプトは自動的に戦闘に入り、カードを選択し、繰り返し、体力を使い果たしてまで実行します。
 
 
 バグとか機能要望とかは大歓迎。issue掲示板で新たなスレを立ち上げてください。
+
+## 他のスクリプト:
