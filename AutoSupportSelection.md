@@ -1,4 +1,4 @@
-# Support_PreferredServants and Support_PreferredCEs
+## Support_PreferredServants and Support_PreferredCEs
 
 Consider the following example:
 ```
@@ -35,7 +35,7 @@ And select it **immediately** once the script found any of them.
 
 ***
 
-# Support_SelectionMode, Support_MaxUpdates, and Support_FallbackTo
+## Support_SelectionMode, Support_MaxUpdates, and Support_FallbackTo
 
 If the servant/CE is not found in the support list, the script will click refresh as many times as defined in ```Support_MaxUpdates```.
 
