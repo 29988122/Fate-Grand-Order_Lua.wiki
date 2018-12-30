@@ -5,6 +5,7 @@
 
 # User Documentation
 * [How to take a screenshot and resize properly](https://github.com/29988122/Fate-Grand-Order_Lua/wiki/How-to-take-a-screenshot-and-resize-properly)
+* [One account on different phones emus at the same time](https://github.com/29988122/Fate-Grand-Order_Lua/wiki/One-account-on-different-phones-emus-at-the-same-time)
 
 ***
 
