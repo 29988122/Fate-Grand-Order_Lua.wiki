@@ -19,7 +19,8 @@ And select it **immediately** once the script found any of them. The script sear
 Consider another example:
 ```
 Support_PreferredServants = "waver.png, tamamo.png"
-Support_PreferredCEs = "*lunchtime.png, maid_in_halloween.png" -- prepend a * if you want to make sure it is MLB (Max Level Break, hence the star sign.)
+Support_PreferredCEs = "*lunchtime.png, maid_in_halloween.png" 
+(Prepend a * if you want to make sure it is MLB (Max Level Break, hence the star sign.))
 ```
 And the script will search for:
 
