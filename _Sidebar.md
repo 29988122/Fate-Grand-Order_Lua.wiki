@@ -4,6 +4,10 @@
 * [マニュアル](https://github.com/29988122/Fate-Grand-Order_Lua/wiki/readme.md-%E6%97%A5%E6%9C%AC%E8%AA%9E)
 
 # Documentation
+* [How to take and resize a screenshot properly](https://github.com/29988122/Fate-Grand-Order_Lua/wiki/How-to-take-and-resize-a-screenshot-properly)
+
+***
+
 * [Module Behavior](https://github.com/29988122/Fate-Grand-Order_Lua/wiki/Module-Behavior-Documentation)
 
 * [https://www.google.com/](https://www.google.com/)
