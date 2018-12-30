@@ -79,7 +79,7 @@ Androidの安全機能はバージョンアップ毎に厳しくなり、rootな
 ## 他のスクリプト:
 [英語バージョン](https://github.com/29988122/Fate-Grand-Order_Lua/blob/master/README.md)を参照してください。
 
-$# イベント:
+## イベント:
 [英語バージョン](https://github.com/29988122/Fate-Grand-Order_Lua/blob/master/README.md)を参照してください。
 
 ## 上級者機能:
