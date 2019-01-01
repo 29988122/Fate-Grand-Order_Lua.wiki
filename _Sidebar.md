@@ -13,6 +13,7 @@
 * [Lua 5.1](https://www.lua.org/manual/5.1/)
 * [Sikuli script, implemented partially by AnkuLua](http://doc.sikuli.org/sikuli-script-index.html)
 * [AnkuLua framework API](http://ankulua.boards.net/thread/181/api-quick-reference)
+* [In-Game Result Screen Flow](https://github.com/29988122/Fate-Grand-Order_Lua/wiki/Result-Screen-Flow)
 
 ## Module Behavior
 * [AutoSupportSelection](https://github.com/29988122/Fate-Grand-Order_Lua/wiki/AutoSupportSelection)
