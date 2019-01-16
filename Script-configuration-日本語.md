@@ -100,11 +100,16 @@ weak arts->weak buster->weak buster
 ->arts->buster->quick->resist arts->resist buster->resist quick
 の順番でカードを選択します。
 ```
+***
 
-### 自動目標選択
+### 目標自動選択
 
 Battle_AutoChooseTarget = 1
 ```
 戦闘中にServantとDangerを優先的に目標として選択します。
 1はオン、0はオフ。
 ```
+
+### 宝具自動使用
+
+
