@@ -1,6 +1,6 @@
 スタミナ自動補充
-```
 Refill_Enabled = 0, 1
+```
 AutoRefillのメインスイッチ。0はオフ、1はオン。
 ```
 Refill_Resource = "SQ", "All Apples", "Gold", "Silver", "Bronze"
