@@ -84,22 +84,8 @@ Skill_Commandと同じ方法で予め設定してください。
 
 ### カード選択順位変更
 
-Battle_CardPriority = "BAQ"
-```
-モードは二つがあります。
+こちらの詳細説明に参照してください：[https://github.com/29988122/Fate-Grand-Order_Lua#card-priority-customization](https://github.com/29988122/Fate-Grand-Order_Lua#card-priority-customization)
 
-簡単モード:
-例:"BAQ"の場合は
-weak buster->buster->resist buster->weak arts->arts->resist arts
-->weak quick->quick->resist quick
-の順番でカードを選択します。
-
-詳細モード:
-例:"WA, WB, WQ, A, B, Q, RA, RQ, RB"の場合は
-weak arts->weak buster->weak buster
-->arts->buster->quick->resist arts->resist buster->resist quick
-の順番でカードを選択します。
-```
 ***
 
 ### 目標自動選択
@@ -110,6 +96,16 @@ Battle_AutoChooseTarget = 1
 1はオン、0はオフ。
 ```
 
+***
+
 ### 宝具自動使用
+```
+宝具の使用パターン：
+• disabled: 宝具を使わない。
+• danger: DANGERとSERVANTが現したら自動的に毎回使います。
+• spam: 宝具が溜まったら直ちに使います。
+
+```
+
 
 
