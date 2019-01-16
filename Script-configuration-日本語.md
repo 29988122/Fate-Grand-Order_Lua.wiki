@@ -127,4 +127,4 @@ UnstableFastSkipDeadAnimation = 0
 
 こちらを参照してください：
 
-[https://github.com/29988122/Fate-Grand-Order_Lua/wiki/Script-configuration-%E6%97%A5%E6%9C%AC%E8%AA%9E](https://github.com/29988122/Fate-Grand-Order_Lua/wiki/Script-configuration-%E6%97%A5%E6%9C%AC%E8%AA%9E)
+[https://github.com/29988122/Fate-Grand-Order_Lua#events](https://github.com/29988122/Fate-Grand-Order_Lua#events)
