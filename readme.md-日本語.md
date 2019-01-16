@@ -44,7 +44,7 @@
 
 1.**Androidで**AnkuLuaの最新バージョンをインストールしてください。https://play.google.com/store/apps/details?id=com.appautomatic.ankulua.trial
 
-2.当スクリプトの最新バージョン[release](https://github.com/29988122/Fate-Grand-Order_Lua/releases)をダウンロードし、**パソコンに**解凍してください。
+2.当スクリプトの最新バージョン[release](https://github.com/29988122/Fate-Grand-Order_Lua/archive/master.zip)をダウンロードし、**パソコンに**解凍してください。
 
 3.解凍されたフォルダをAndroidに丸ごとコピーしてください。
 
