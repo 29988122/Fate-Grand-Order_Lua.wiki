@@ -99,6 +99,8 @@ Battle_AutoChooseTarget = 1
 ***
 
 ### 宝具自動使用
+
+Battle_NoblePhantasm = "disabled" 
 ```
 宝具の使用パターン：
 • disabled: 宝具を使わない。
@@ -107,5 +109,16 @@ Battle_AutoChooseTarget = 1
 
 ```
 
+### エネミーと味方の消滅短縮
 
+UnstableFastSkipDeadAnimation = 0
+```
+0はオフ、1はオン。不安定なので、オンにするのはお勧めしない。
+```
 
+***
+
+### イベントステージ
+
+isEvent = 0
+こちらに参照してください
