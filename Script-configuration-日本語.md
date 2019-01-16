@@ -20,7 +20,9 @@ All ApplesとBronzeの場合は資源を二倍を消費する可能性があり�
 
 ### サポートサーヴァント自動選択
 
-こちらの詳細説明を参照してください： [https://github.com/29988122/Fate-Grand-Order_Lua/blob/master/README.md#autosupportselection](https://github.com/29988122/Fate-Grand-Order_Lua/blob/master/README.md#autosupportselection)
+こちらの詳細説明を参照してください： 
+
+[https://github.com/29988122/Fate-Grand-Order_Lua/blob/master/README.md#autosupportselection](https://github.com/29988122/Fate-Grand-Order_Lua/blob/master/README.md#autosupportselection)
 
 ***
 
@@ -109,6 +111,8 @@ Battle_NoblePhantasm = "disabled"
 
 ```
 
+***
+
 ### エネミーと味方の消滅短縮
 
 UnstableFastSkipDeadAnimation = 0
@@ -121,4 +125,5 @@ UnstableFastSkipDeadAnimation = 0
 ### イベントステージ
 
 isEvent = 0
-こちらに参照してください
+こちらを参照してください：
+[https://github.com/29988122/Fate-Grand-Order_Lua/wiki/Script-configuration-%E6%97%A5%E6%9C%AC%E8%AA%9E](https://github.com/29988122/Fate-Grand-Order_Lua/wiki/Script-configuration-%E6%97%A5%E6%9C%AC%E8%AA%9E)
