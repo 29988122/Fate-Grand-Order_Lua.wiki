@@ -42,7 +42,7 @@
 
 ## 安裝:
 1. **在Android上**安裝最新版本的AnkuLua。 https://play.google.com/store/apps/details?id=com.appautomatic.ankulua.trial
-2. 下載本腳本的最新版本，[release](https://github.com/29988122/Fate-Grand-Order_Lua/releases)，解壓縮到**電腦上**。
+2. 下載本腳本的最新版本，[release](https://github.com/29988122/Fate-Grand-Order_Lua/archive/master.zip)，解壓縮到**電腦上**。
 3. 把解壓縮好的資料夾整個複製到Android內。
 4. **在Android上**，打開usb 除錯。
 5. 把Android用usb線連到電腦上。之後在**電腦上的資料夾**執行```Fate-Grand-Order_Lua\ama_daemon```資料夾裡面的run.bat。
