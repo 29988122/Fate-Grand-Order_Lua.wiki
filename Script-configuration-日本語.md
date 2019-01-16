@@ -71,10 +71,40 @@ BATTLE 3:
 
 Enable_Autoskill_List = 0, 1
 ```
-Enable_Autoskill_List = 1の場合は、スクリプトが起動する際、複数のオートスキル設定から一つを選択することができます。
+Enable_Autoskill_List = 1の場合は、スクリプトが起動する際、
+複数のオートスキル設定から一つを選択することができます。
 ```
 Autoskill_List[i][j] = " "
 ```
 Skill_Commandと同じ方法で予め設定してください。
 リストの名前は変更できます。（Settings No.1, No.2, など）
+```
+
+***
+
+### カード選択順位変更
+
+Battle_CardPriority = "BAQ"
+```
+モードは二つがあります。
+
+簡単モード:
+例:"BAQ"の場合は
+weak buster->buster->resist buster->weak arts->arts->resist arts
+->weak quick->quick->resist quick
+の順番でカードを選択します。
+
+詳細モード:
+例:"WA, WB, WQ, A, B, Q, RA, RQ, RB"の場合は
+weak arts->weak buster->weak buster
+->arts->buster->quick->resist arts->resist buster->resist quick
+の順番でカードを選択します。
+```
+
+### 自動目標選択
+
+Battle_AutoChooseTarget = 1
+```
+戦闘中にServantとDangerを優先的に目標として選択します。
+1はオン、0はオフ。
 ```
