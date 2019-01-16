@@ -86,7 +86,8 @@ Skill_Commandと同じ方法で予め設定してください。
 
 ### カード選択順位変更
 
-こちらの詳細説明に参照してください：[https://github.com/29988122/Fate-Grand-Order_Lua#card-priority-customization](https://github.com/29988122/Fate-Grand-Order_Lua#card-priority-customization)
+こちらの詳細説明を参照してください：
+[https://github.com/29988122/Fate-Grand-Order_Lua#card-priority-customization](https://github.com/29988122/Fate-Grand-Order_Lua#card-priority-customization)
 
 ***
 
