@@ -35,7 +35,7 @@ Please check here for detailed explaination：
 
 Enable_Autoskill = 0, 1
 ```
-The main switch of AutoSkill. 0 to disabl, 1 to enable.
+The main switch of AutoSkill. 0 to disable, 1 to enable.
 ```
 Skill_Confirmation = 0, 1
 ```
