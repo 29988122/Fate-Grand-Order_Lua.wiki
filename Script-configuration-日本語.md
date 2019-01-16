@@ -6,7 +6,8 @@ AutoRefillのメインスイッチ。0はオフ、1はオン。
 Refill_Resource = "SQ", "All Apples", "Gold", "Silver", "Bronze"
 ```
 体力補充用の資源選択。
-SQは聖晶石、Goldは黄金の果実、Silverは白銀の果実、Bronzeは赤銅の果実。All Applesは使える果実を赤銅->白銀->黄金の順番で消費します。
+SQは聖晶石、Goldは黄金の果実、Silverは白銀の果実、Bronzeは赤銅の果実。
+All Applesは使える果実を赤銅->白銀->黄金の順番で消費します。
 ```
 Refill_Repetitions = 0
 ```
