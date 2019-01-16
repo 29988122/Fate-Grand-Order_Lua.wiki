@@ -20,7 +20,7 @@ All ApplesとBronzeの場合は資源を二倍を消費する可能性があり�
 
 ### サポートサーヴァント自動選択
 
-こちらの詳細説明を参照してください： 
+こちらの詳細説明を参照してください：
 
 [https://github.com/29988122/Fate-Grand-Order_Lua/blob/master/README.md#autosupportselection](https://github.com/29988122/Fate-Grand-Order_Lua/blob/master/README.md#autosupportselection)
 
@@ -39,7 +39,7 @@ Skill_Confirmation = 0, 1
 ```
 Skill_Command = ""
 ```
-オートスキル:
+オートスキル：
 ',' = ターン数
 ',#,' = BATTLE 数
 '0' = 1回ターンスキップする
@@ -51,18 +51,18 @@ Skill_Command = ""
 
 コマンドは "" の間に入力してください。
 
-例:
+例：
 Skill_Command = "bce,0,f3hi,#,j2d,#,4,a1g3"
 
-BATTLE 1:
+BATTLE 1：
 第1回 - サーヴァント 1 のスキル b, c, サーヴァント 2 のスキル e
 第2回 - スキップする
 第3回 - サーヴァント 2 のスキル f を使ってサーヴァント 3 を対象とする, サーヴァント 3 のスキル h, i
 
-BATTLE 2:
+BATTLE 2：
 第1回 - マスタースキル j を使ってサーヴァント 2 を対象とする, サーヴァント 2 のスキル d
 
-BATTLE 3:
+BATTLE 3：
 第1回 - サーヴァント 1 の宝具を使う
 第2回 - サーヴァント 1 のスキル a を使って自分を対象とする, サーヴァント 3 のスキル g を使って自分を対象とする
 ```
@@ -76,7 +76,7 @@ Enable_Autoskill_List = 0, 1
 Enable_Autoskill_List = 1の場合は、スクリプトが起動する際、
 複数のオートスキル設定から一つを選択することができます。
 ```
-Autoskill_List[i][j] = " "
+Autoskill_List[i][j] = ""
 ```
 Skill_Commandと同じ方法で予め設定してください。
 リストの名前は変更できます。（Settings No.1, No.2, など）
@@ -87,6 +87,7 @@ Skill_Commandと同じ方法で予め設定してください。
 ### カード選択順位変更
 
 こちらの詳細説明を参照してください：
+
 [https://github.com/29988122/Fate-Grand-Order_Lua#card-priority-customization](https://github.com/29988122/Fate-Grand-Order_Lua#card-priority-customization)
 
 ***
@@ -106,10 +107,9 @@ Battle_AutoChooseTarget = 1
 Battle_NoblePhantasm = "disabled" 
 ```
 宝具の使用パターン：
-• disabled: 宝具を使わない。
-• danger: DANGERとSERVANTが現したら自動的に毎回使います。
-• spam: 宝具が溜まったら直ちに使います。
-
+• disabled：宝具を使わない。
+• danger：DANGERとSERVANTが現したら自動的に毎回使います。
+• spam：宝具が溜まったら直ちに使います。
 ```
 
 ***
@@ -125,6 +125,6 @@ UnstableFastSkipDeadAnimation = 0
 
 ### イベントステージ
 
-isEvent = 0
 こちらを参照してください：
+
 [https://github.com/29988122/Fate-Grand-Order_Lua/wiki/Script-configuration-%E6%97%A5%E6%9C%AC%E8%AA%9E](https://github.com/29988122/Fate-Grand-Order_Lua/wiki/Script-configuration-%E6%97%A5%E6%9C%AC%E8%AA%9E)
