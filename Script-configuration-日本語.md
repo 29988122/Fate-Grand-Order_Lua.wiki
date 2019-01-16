@@ -20,7 +20,7 @@ All ApplesとBronzeの場合は資源を二倍を消費する可能性があり�
 
 ### サポートサーヴァント自動選択
 
-こちらの詳細説明に参照してください： [https://github.com/29988122/Fate-Grand-Order_Lua/blob/master/README.md#autosupportselection](https://github.com/29988122/Fate-Grand-Order_Lua/blob/master/README.md#autosupportselection)
+こちらの詳細説明を参照してください： [https://github.com/29988122/Fate-Grand-Order_Lua/blob/master/README.md#autosupportselection](https://github.com/29988122/Fate-Grand-Order_Lua/blob/master/README.md#autosupportselection)
 
 ***
 
